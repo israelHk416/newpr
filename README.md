@@ -1,4 +1,4 @@
-# Naol Yizotaw Lammessa
+# Naol Yizotaw
 
 **Full-Stack Developer | Backend Engineer | Digital Innovator**
 
@@ -44,16 +44,19 @@ Motivated and tech-driven student passionate about full-stack development, backe
 ## Projects
 
 ### Fleet Resource Management System
+
 > **MERN Stack**
 
 Full-stack fleet management web application for monitoring vehicles, drivers, and maintenance schedules. Features backend APIs with Node.js/Express, MongoDB for data persistence, and a responsive React frontend with real-time data visualization and CRUD operations.
 
 ### Real-Time Chat Web App
+
 > **MERN Stack | Socket.IO**
 
 Real-time chat application enabling seamless instant messaging with user authentication, message persistence, and responsive design. Built with MongoDB, Express, React, Node.js, and Socket.IO.
 
 ### Personal Portfolio Website
+
 > **HTML | CSS | JavaScript (ES6+)**
 
 Responsive personal portfolio showcasing skills, certificates, and projects. Integrated contact form and deployed using GitHub Pages.
@@ -62,11 +65,11 @@ Responsive personal portfolio showcasing skills, certificates, and projects. Int
 
 ## Education
 
-| Degree | Institution | Period |
-|--------|------------|--------|
-| Software Engineering | HiLCoE School of Computer Science & Technology | 2022 – Present |
-| Mechanical Engineering | Addis Ababa University | 2024 – 2028 |
-| Back-End Development Training | ALX Ethiopia | 2024 |
+| Degree                        | Institution                                    | Period         |
+| ----------------------------- | ---------------------------------------------- | -------------- |
+| Software Engineering          | HiLCoE School of Computer Science & Technology | 2022 – Present |
+| Mechanical Engineering        | Addis Ababa University                         | 2024 – 2028    |
+| Back-End Development Training | ALX Ethiopia                                   | 2024           |
 
 ---
 
